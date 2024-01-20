@@ -24,7 +24,7 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 - Change hostname (super15.cyber.local)
 
 
-# VMware ESXI Configuration/Initial setup 
+# VMware ESXI Host Configuration/Initial setup 
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/38b762a3-efb0-43f1-9d52-92010ce678f4)
 
