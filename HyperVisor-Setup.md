@@ -3,9 +3,9 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 
 # ESXI INSTALLATION
 
-1. Access Server Console (WE did this remotley through IKVM)
-Find IP on network assignment sheet and visit 
-Login in with instructor porvided super credentials
+1. Access management interface (WE did this remotley through IKVM)
+- Find IP on network assignment sheet and visit 
+- Login in with instructor porvided super credentials
 
 2.  Access Server Console <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/05977527-f47c-4018-b8d3-7277e8380c09)
