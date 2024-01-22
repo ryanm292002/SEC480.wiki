@@ -48,7 +48,7 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 4. Create new switch for WAN
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/7de6bdbf-a3e3-4660-9acc-689c18302cb4)
 
-5. Create new port group for WAN
+5. Create new port group for WAN, add newly created switch in step 4 to this port group
 
 # PFSENSE (FIREWALL SETUP)
 - Go through default installation configuration, pick option 2 to configure proper interfaces
