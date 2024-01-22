@@ -17,18 +17,14 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/69edc105-87d8-477c-8c55-6f81cb4bad49)
 
 4. ESXi host management (while logged into actual server through IPMI/remote console)
-- Change to proper Default gateway // DNS
-![image](https://github.com/ryanm292002/SEC480/assets/71150667/63e212cf-3932-4cc9-839c-e2237cb0ae0d)
-
+- Change to proper Default gateway // IP configuration from network assignment:
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/0cb9e004-0ed7-4085-b0cb-528f13d4e69f)
 
-Change to proper connection:
+- Change to proper connection:
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/b71873b2-b10d-40e4-b1df-d653cd71bf1d)
 
-
-
-
-- Change hostname (super15.cyber.local)
+- Change hostname/ DNS servers(super15.cyber.local):
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/7abf0597-a9bb-41dc-bd7b-c6ec38b36d15)
 
 
 # VMware ESXI Host Configuration/Initial setup 
@@ -42,7 +38,38 @@ Change to proper connection:
 1. Add second hard drive ass a second data store
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/77f58545-2fbb-42fd-81e6-226c93b25756)
 
-2. 
+2. Create new VM, for this lab we need 2, PFsense firewall VM, Xubuntu WAN box
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/1c688fe9-1425-42f6-b674-55f0d04b33c5)
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/30ee4e5e-43c6-4a41-b0cb-497400110251)
+
+3. Use ISO when creating VM
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/9e23fc7f-ca30-4bf1-9ccc-dcacd65067c9)
+
+# PFSENSE (FIREWALL SETUP)
+- Go through default installation configuration, pick option 2 to configure proper interfaces
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/f3cda6b5-fb1d-4fff-8f23-983ea3011c86)
+
+# Xubuntu-wan box setup
+- Create new vm via ISO, install Xubuntu
+
+- Access PFsense via IP address, manage firewall
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/951da005-ab9b-4f41-9428-72a1521c9b0f)
+
+- Xubuntu network configiguration
+1. Change IP, Keep on VM network, change default gateway, change DNS server, change first route to 10.0.17.2
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/ec337ca7-f03e-4835-ab73-c805456cb9c0)
+
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/245fd894-e17e-4b15-985d-43f3ac30df0d)
+
+- Visit champlain.edu to test network connection/ping 8.8.8.8
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/464e2ea7-c43f-4bc9-a649-de22b40f967f)
+
+
+
+
+
+
+
 
 
 
