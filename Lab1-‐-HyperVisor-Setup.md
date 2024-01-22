@@ -56,7 +56,9 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/951da005-ab9b-4f41-9428-72a1521c9b0f)
 
 - Xubuntu network configiguration
-1. Change IP, Keep on VM network, change default gateway, change DNS server, change first route to 10.0.17.2
+1. Change IP, Keep on VM network until after installation, change default gateway, change DNS server, change first route to 10.0.17.2
+
+Keep on VM network until after installation, after installation can move it to create 480-wan network (adapter 2 on the firewall/10.0.17.2)
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/ec337ca7-f03e-4835-ab73-c805456cb9c0)
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/245fd894-e17e-4b15-985d-43f3ac30df0d)
