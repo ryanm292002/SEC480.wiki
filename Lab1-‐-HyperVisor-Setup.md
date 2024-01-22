@@ -45,6 +45,11 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 3. Use ISO when creating VM
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/9e23fc7f-ca30-4bf1-9ccc-dcacd65067c9)
 
+4. Create new switch for WAN
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/7de6bdbf-a3e3-4660-9acc-689c18302cb4)
+
+5. Create new port group for WAN
+
 # PFSENSE (FIREWALL SETUP)
 - Go through default installation configuration, pick option 2 to configure proper interfaces
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/f3cda6b5-fb1d-4fff-8f23-983ea3011c86)
