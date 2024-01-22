@@ -20,6 +20,13 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 - Change to proper Default gateway // DNS
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/63e212cf-3932-4cc9-839c-e2237cb0ae0d)
 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/0cb9e004-0ed7-4085-b0cb-528f13d4e69f)
+
+Change to proper connection:
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/b71873b2-b10d-40e4-b1df-d653cd71bf1d)
+
+
+
 
 - Change hostname (super15.cyber.local)
 
