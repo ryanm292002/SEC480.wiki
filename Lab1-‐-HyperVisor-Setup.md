@@ -1,7 +1,7 @@
 
 Assigned a physical server located in Joyce, assigned a odd number. Goal: install ESXi 8x on server and deploy networking, firewall (pfsense) and a management virtual machine (xubutntu machine)
 
-# ESXI INSTALLATION (SERVER MANAGMENT THROUGH IPMI)
+# ESXI INSTALLATION (SERVER MANAGMENT THROUGH IPMI) DAY 1 
 
 1. Access management interface (WE did this remotley through IKVM)
 - Find IP on network assignment sheet and visit 
@@ -27,7 +27,7 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/7abf0597-a9bb-41dc-bd7b-c6ec38b36d15)
 
 
-# VMware ESXI Host Configuration/Initial setup 
+# VMware ESXI Host Configuration/Initial setup Day 1-5)
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/38b762a3-efb0-43f1-9d52-92010ce678f4)
 
@@ -50,11 +50,11 @@ Assigned a physical server located in Joyce, assigned a odd number. Goal: instal
 
 5. Create new port group for WAN, add newly created switch in step 4 to this port group
 
-# PFSENSE (FIREWALL SETUP)
+# PFSENSE (FIREWALL SETUP) (Day 5)
 - Go through default installation configuration, pick option 2 to configure proper interfaces
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/f3cda6b5-fb1d-4fff-8f23-983ea3011c86)
 
-# Xubuntu-wan box setup
+# Xubuntu-wan box setup (Day 5)
 - Create new vm via ISO, install Xubuntu
 
 - Access PFsense via IP address, manage firewall
