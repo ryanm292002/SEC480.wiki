@@ -1,5 +1,5 @@
 
-Assigned a physical server located in Joyce, assigned a odd number. Goal: install ESXi 8x on server and deploy networking, firewall and a management virtual machine
+Assigned a physical server located in Joyce, assigned a odd number. Goal: install ESXi 8x on server and deploy networking, firewall (pfsense) and a management virtual machine (xubutntu machine)
 
 # ESXI INSTALLATION (SERVER MANAGMENT THROUGH IPMI)
 
