@@ -37,7 +37,7 @@ SSH then use PowerShell to install AD, point to correct default gateway. Install
 2. SSH to DC1 deployer account from xubuntu-wan, start to run PowerShell commands
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/92fc0500-448d-4d82-9ebb-aea34a4bd514)
 
-FOR NEXT COUPLE STEPS I USED THIS LINK: https://www.readandexecute.com/how-to/server-2016/active-directory/installing-active-directory-with-powershell-windows-server-2016/
+FOR NEXT COUPLE STEPS I USED THIS LINK (works for 2019 even tho the article is 2016): https://www.readandexecute.com/how-to/server-2016/active-directory/installing-active-directory-with-powershell-windows-server-2016/
 
 3. Install ADDS
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` 
