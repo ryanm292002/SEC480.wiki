@@ -1,4 +1,4 @@
-Configuring Windows VM (sysprep to create clone)
+# SYSPREP WINDOWS Server 
 1. Upload windows server ISO to datastore
 
 2. Create/register new VM named "dc1", put it on VM network initially
