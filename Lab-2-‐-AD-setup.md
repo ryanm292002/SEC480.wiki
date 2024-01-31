@@ -6,7 +6,7 @@ Configuring Windows VM (sysprep to create clone)
 3. Start with the Windows server 2019 setup
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/acbd862b-eaf5-409b-ae6c-333986e1364b)
 
-4. On create password for default user, ctrl + shift + f3 to enter sysprep
+4. On create password for default user, ctrl + shift + f3 to enter sysprep <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/2b929bb8-eac6-4296-8381-149bd0cee21a)
 
 
