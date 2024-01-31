@@ -29,8 +29,10 @@ C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.
 10. TAKE SNAPSHOT , Move DC1 back to 480-wan network
 
 
-# Configure AD (from Ubuntu-wan management box)
+# Configure AD (from xUbuntu-wan management box)
 SSH then use PowerShell to install AD, point to correct default gateway. Install/configure forest, dhcp, dns. Make a local admin for dc1 
+
+1. Login to DC1 just to change admin password and give an IP address, rest manage from SSH/powershell via xubuntu box
 
 
 
