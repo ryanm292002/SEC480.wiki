@@ -32,7 +32,24 @@ C:\Windows\System32\Sysprep\sysprep.exe /oobe /generalize /unattend:C:\unattend.
 # Configure AD (from xUbuntu-wan management box)
 SSH then use PowerShell to install AD, point to correct default gateway. Install/configure forest, dhcp, dns. Make a local admin for dc1 
 
-1. Login to DC1 just to change admin password and give an IP address // give hostname, rest manage from SSH/powershell via xubuntu box
+1. Login to DC1 just to change admin password and give an IP address // give hostname, rest manage from SSH/PowerShell via xubuntu box
+
+2. SSH to DC1 deployer account from xubuntu-wan, start to run PowerShell commands
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/92fc0500-448d-4d82-9ebb-aea34a4bd514)
+
+FOR NEXT COUPLE STEPS I USED THIS LINK: https://www.readandexecute.com/how-to/server-2016/active-directory/installing-active-directory-with-powershell-windows-server-2016/
+
+3. Install ADDS
+`Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/27f4485a-fb62-4900-a924-a5e60585ff3e)
+
+4. Install forest, name it
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/f0c0cf98-0c45-4f71-a80f-cf25cc5b7f66)
+` Install-ADDSForest -DomainName YOURDOMAINHERE -InstallDNS`
+
+5. Test functionality of ADDS/domain
+`Get-AdDomain`
+
 
 
 
