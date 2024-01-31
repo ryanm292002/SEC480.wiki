@@ -10,7 +10,7 @@ Configuring Windows VM (sysprep to create clone)
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/2b929bb8-eac6-4296-8381-149bd0cee21a)
 
 
-5. in sconfig, change time zone to est, change update to manual, check for updates manually
+5. in sconfig, change time zone to est, change update to manual, check for updates manually// install if any available
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/565b30bc-1cc8-45a5-9e84-c58e84bc7bc3)
 
 Reboot and update till there are no more applicable updates
