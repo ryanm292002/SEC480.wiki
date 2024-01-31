@@ -47,8 +47,7 @@ FOR NEXT COUPLE STEPS I USED THIS LINK: https://www.readandexecute.com/how-to/se
 ` Install-ADDSForest -DomainName YOURDOMAINHERE -InstallDNS`
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/f0c0cf98-0c45-4f71-a80f-cf25cc5b7f66)
 
-
-5. Test functionality of ADDS/domain
+5. After server reboot, Test functionality of ADDS/domain
 `Get-AdDomain`
 
 
