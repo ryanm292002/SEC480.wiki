@@ -50,13 +50,49 @@ FOR NEXT COUPLE STEPS I USED THIS LINK (works for 2019 even tho the article is 2
 5. After server reboot, Test functionality of ADDS/domain
 `Get-AdDomain`
 
-# Create DNS Records (powershell)
-1. Create A record, auto create ptr record with "`-CreatePtr`"
+# Create DNS Records (powershell) (https://learn.microsoft.com/en-us/powershell/module/dnsserver/add-dnsserverresourcerecorda?view=windowsserver2022-ps)
+1. Create A record, auto create ptr record with 
+`Add-DnsServerResourceRecordA -Name "host23" -ZoneName "contoso.com" -AllowUpdateAny -IPv4Address "172.18.99.23" -CreatePtr`
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/4e29c283-4b08-47d0-bd43-ae7d8611f588)
 
 # Enable Powershell
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/4ee88632-ae8c-43cf-aaa2-cd628e3bbac6)
+`Set-ItemProperty -Path 'HKLM:\System\CurrentControlSet\Control\Terminal Server'-name "fDenyTSConnections" -Value 0`
+`Enable-NetFirewallRule -DisplayGroup "Remote Desktop"`
 
 # Install DHCP
+1. `Install-WindowsFeature DHCP -IncludeManagementTools`
+
+
+2. Create dhcp security group and restart
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/a3c3c160-0dc1-44c9-8678-03b505360a39)
+
+3. Create Scope
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/12cb6a35-42fb-4449-ba4f-faf46faaf8cc)
+`Add-DHCPServerv4Scope -Name “Employee Scope” -StartRange 192.168.64.10 -EndRange 192.168.64.30 -SubnetMask 255.255.255.0 -State Active`
+
+4. Authorize dhcp server to operate in domain
+Set-DHCPServerv4OptionValue -ScopeID 192.168.64.0 -DnsDomain corp.momco.com -DnsServer 192.168.64.2 -Router 192.168.64.1 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/ccc9aed4-5bae-4d0b-84b3-ed66d5f41ded)
+
+5. Confirm Scope has been made: 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/0880609d-2750-434f-9eb5-923f68c8bff6)
+
+
+# Tests done:
+Show adds, show dns commands/ installation on dc1
+
+nslookup ryan.local, xubuntu-wan, dc1, 480-fw
+
+login to named domain admin user through ssh using @dc1 (dns)
+
+`Get -DnsServerResourceRecord -ZoneName ryan.local --RRType A | Format-table `
+`Get -DnsServerResourceRecord -ZoneName 17.0.10.in-addr-arpa --RRType ptr | Format-table `
+
+`Get-DhcpServerv4Scope`
+
+Login to dc1 from ubuntu box using remmina
+
 
 
 
