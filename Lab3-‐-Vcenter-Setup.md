@@ -1,5 +1,8 @@
 1. In esxi, change CD/ data iso of uxbuntu wan to vcenter vsca iso
 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/81dc5ccc-44a9-453c-927b-726e3241e2f4)
+
+
 2. Mount the ISO, change to the VSCA directory in terminal, go to vsca ui installer, run the installer inside on lin64 folder
 `./installer`
 
