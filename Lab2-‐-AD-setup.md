@@ -94,6 +94,11 @@ login to named domain admin user through ssh using @dc1 (dns)
 Login to dc1 from ubuntu box using remmina
 
 
+# Struggles
+
+DNS wasnt working on xubuntu, had to go into /etc/resolv.conf and change nameserver to 10.0.17.4 (domain contorller)
+
+
 
 
 
