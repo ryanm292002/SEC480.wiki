@@ -43,7 +43,7 @@ FOR NEXT COUPLE STEPS I USED THIS LINK (works for 2019 even tho the article is 2
 `Install-WindowsFeature AD-Domain-Services -IncludeManagementTools` 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/27f4485a-fb62-4900-a924-a5e60585ff3e)
 
-4. Install forest, name it
+4. Install forest, name it (also installed DNS here)
 ` Install-ADDSForest -DomainName YOURDOMAINHERE -InstallDNS`
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/f0c0cf98-0c45-4f71-a80f-cf25cc5b7f66)
 
