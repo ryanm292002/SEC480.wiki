@@ -54,6 +54,10 @@ FOR NEXT COUPLE STEPS I USED THIS LINK (works for 2019 even tho the article is 2
 1. Create A record, auto create ptr record with "`-CreatePtr`"
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/4e29c283-4b08-47d0-bd43-ae7d8611f588)
 
+# Enable Powershell
+
+# Install DHCP
+
 
 
 
