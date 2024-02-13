@@ -10,7 +10,7 @@
 - Verify the certificate works (open in dc1)
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/5abb5bc0-ded6-4e9d-b5a1-6c7f84f9e4bd)
 - Second Verification
-netstate -ano | findstr 636
+`netstat -ano | findstr 636`
 
 2. Create ou structure
 
