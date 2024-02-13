@@ -22,7 +22,7 @@
 
 4. Reboot Node (CLI)
 (https://portal.nutanix.com/page/documents/details?targetId=vSphere-Admin6-AOS-v6_7:vsp-node-restart-vsphere6-t.html)
-- Poweroff all hosts in node >> Right click host in vcenter >> Maintenance mode >> enter maintenence mode
+- Poweroff all hosts in node (power off from esxi host not vcenter) >> Right click host in vcenter >> Maintenance mode >> enter maintenence mode
 
 
 
