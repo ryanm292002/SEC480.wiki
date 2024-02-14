@@ -100,7 +100,7 @@
 11. Remove the linked clone
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/5326e7b4-b8fd-4985-852c-d5490d76c090)
 
-4.3 Ubuntu-LinkedClone
+# 4.3 Ubuntu-LinkedClone
 
 1. Create 2 new vmware folders (prod, base VM)
 
