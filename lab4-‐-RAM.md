@@ -82,22 +82,22 @@
 
 `Get-VMhost`
 
-7. Create data store variable:
+7. Create data store variable: <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/afdf7d94-8ccc-4a70-8e03-1865e23f55cb)
 
-8. Create linked clone variable
+8. Create linked clone variable <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/5ec05a6b-fade-446a-bf05-059903778c40)
 
-9. Create a new linked clone, once the linked clone is made you can create new base VMS
+9. Create a new linked clone, once the linked clone is made you can create new base VMS <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/32dca189-ea20-44c2-a987-f8fd04e460e5)
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/be9a3fce-15cc-4f73-a9d5-466f8f7d9c31)
 
 
-10. Take a snapshot of the base VM
+10. Take a snapshot of the base VM <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/e6f328af-ed0a-44e1-b638-dca85fd075db)
 
-11. Remove the linked clone
+11. Remove the linked clone <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/5326e7b4-b8fd-4985-852c-d5490d76c090)
 
 # 4.3 Ubuntu-LinkedClone
@@ -110,7 +110,7 @@
 3. Follow instructions to setup the VM correctly.
 https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 
-4. During installation, create rangeuser
+4. During installation, create rangeuser <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/6fe99468-4904-43b0-9118-133629fe1ae2)
 
 5. Disbale ipv6
@@ -120,6 +120,7 @@ https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 
 6. pull the following script down, then run the script, after script is done, shutdown, remove CD, take a snapshot called "base"
 `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh`
+
 
 
 
