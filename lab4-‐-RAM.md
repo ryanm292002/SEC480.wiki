@@ -22,21 +22,29 @@
 
 4. Reboot Node (CLI)
 (https://portal.nutanix.com/page/documents/details?targetId=vSphere-Admin6-AOS-v6_7:vsp-node-restart-vsphere6-t.html)
-- Poweroff all hosts in node (power off from esxi host not vcenter) >> Right click host in vcenter >> Maintenance mode >> enter maintenence mode
+- Administration >> deployment >> system configuration >> reboot node
 
 
+5. Create ou structure (ad users groups on dc1)
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/94038440-4ac8-49b4-a240-cc7206a35496)
 
-2. Create ou structure
+6. Create vcenterldap service account (this will be the account that binds to vcenter sso)
 
-3. Create vcenterldap service account
-4. Create vcenter-admin AD group (add your -adm useer)
-5. Join vcenter to Domain
-6. Reboot vcenter appliance (this is not just power on/off VM!)
-7. Copy AD cert to xubuntu-wan
-8. May require DC1 reboot
-9. Add new SSO Provider on vcenter (Active Directory over LDAP)
-10. Need the proper “DNs” for users and groups OU’s in AD
-11. Add your vcenter-admin account to SSO Users and Groups - Administrators in vcenter
+7. Create vcenter-admin AD group (add your -adm user) this is the group that will bind to vcenter, if the user is inside the group they will be able to login
+
+8. Copy AD cert to xubuntu-wan (get the cert with the following command)
+`openssl s_client -connect dc1.ryan.local:636 -showcerts`
+
+9. Add new SSO Identity source Provider on vcenter (Active Directory over LDAP)
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/54c2ae77-67f9-453a-bfc2-a20dbe951e9c)
+
+
+10. Need the proper “DNs” for users and groups OU’s in AD (configure properly, add cert taken from dc1)
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/3718b919-9fc9-4382-9653-21a622fa2fb7)
+
+
+11. Add your vcenter-admin account to SSO Users and Groups - Administrators in vcenter (added the vcenter-admins group from step 7 above)
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/89178fda-a392-4bf4-959a-778069d39352)
 
 
  
