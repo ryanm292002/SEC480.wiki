@@ -73,6 +73,11 @@
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/8d8930e9-b937-4ad1-ac3d-e4ef233b9664)
 
+5. Create snapshot variable and capture snapshot using $vm variable
+`$snapshot = Get-Snapshot -VM $vm -Name "Base"`
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/1f275950-358d-4e9d-ae3d-70f047c51fc3)
+
+
 
 
 
