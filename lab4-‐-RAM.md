@@ -77,6 +77,31 @@
 `$snapshot = Get-Snapshot -VM $vm -Name "Base"`
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/1f275950-358d-4e9d-ae3d-70f047c51fc3)
 
+6. Check vmhost // create vmhost variable
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/c8b5588f-b371-432a-ac3a-bdef7312948c)
+
+`Get-VMhost`
+
+7. Create data store variable:
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/afdf7d94-8ccc-4a70-8e03-1865e23f55cb)
+
+8. Create linked clone variable
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/5ec05a6b-fade-446a-bf05-059903778c40)
+
+9. Create a new linked clone, once the linked clone is made you can create new base VMS
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/32dca189-ea20-44c2-a987-f8fd04e460e5)
+
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/be9a3fce-15cc-4f73-a9d5-466f8f7d9c31)
+
+
+10. Take a snapshot of the base VM
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/e6f328af-ed0a-44e1-b638-dca85fd075db)
+
+11. Remove the linked clone
+
+
+
+
 
 
 
