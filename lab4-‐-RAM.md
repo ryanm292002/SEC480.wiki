@@ -121,7 +121,7 @@ https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 6. pull the following script down, then run the script, after script is done, shutdown, remove CD, take a snapshot called "base"
 `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh`
 
-7. Run the script "clone.ps1" in the code section
+7. Run the script "clone.ps1" in the code section to easily create linked clone, create base vm based off that linked clone and then delete the linked clone
 [https://github.com/ryanm292002/SEC480/blob/main/clone.ps1](https://github.com/ryanm292002/SEC480/blob/main/clone.ps1)
 
 
