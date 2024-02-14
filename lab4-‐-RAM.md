@@ -122,7 +122,7 @@ https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh`
 
 7. Run the script "clone.ps1" in the code section
-
+[https://github.com/ryanm292002/SEC480/blob/main/clone.ps1](https://github.com/ryanm292002/SEC480/blob/main/clone.ps1)
 
 
 
