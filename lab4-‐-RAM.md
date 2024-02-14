@@ -59,15 +59,18 @@
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/03b19160-1f59-44eb-b09b-66b5846c116a)
 
 2. Connect to vcenter with newly created variable
-Connect-VIServer -Server $vcenter
+`Connect-VIServer -Server $vcenter`
+
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/eab1655c-6aa7-4416-bfc2-7405de31f1fe)
 
 3. Quick check of what vms are in vcenter
 `get-vm`
+
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/07312d5e-691e-4ee9-a68a-280d6f488787)
 
 4. Set variable to dc1 from get-vm check
-$vm = get-vm -Name dc1
+`$vm = get-vm -Name dc1`
+
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/8d8930e9-b937-4ad1-ac3d-e4ef233b9664)
 
 
