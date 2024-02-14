@@ -121,6 +121,9 @@ https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
 6. pull the following script down, then run the script, after script is done, shutdown, remove CD, take a snapshot called "base"
 `wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh`
 
+7. Run the script "clone.ps1" in the code section
+
+
 
 
 
