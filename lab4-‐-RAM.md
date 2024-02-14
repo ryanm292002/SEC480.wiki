@@ -100,6 +100,30 @@
 11. Remove the linked clone
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/5326e7b4-b8fd-4985-852c-d5490d76c090)
 
+4.3 Ubuntu-LinkedClone
+
+1. Create 2 new vmware folders (prod, base VM)
+
+2. Prepare ubuntu-server iso 
+- Download from: (https://ubuntu.com/download/server)
+
+3. Follow instructions to setup the VM correctly.
+https://greenmountaincyber.com/docs/topics/vmware/base-vms/ubuntu-server/
+
+4. During installation, create rangeuser
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/6fe99468-4904-43b0-9118-133629fe1ae2)
+
+5. Disbale ipv6
+`sudo sysctl -w net.ipv6.conf.all.disable_ipv6=1`
+`sudo sysctl -w net.ipv6.conf.default.disable_ipv6=1`
+`sudo sysctl -w net.ipv6.conf.lo.disable_ipv6=1`
+
+6. pull the following script down, then run the script, after script is done, shutdown, remove CD, take a snapshot called "base"
+`wget https://raw.githubusercontent.com/gmcyber/RangeControl/main/src/scripts/base-vms/ubuntu-server.sh`
+
+
+
+
 
 
 
