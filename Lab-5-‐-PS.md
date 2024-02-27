@@ -9,7 +9,7 @@
 # VSCODE // Powershell module setup
 - Install Vscode from browser
 
-- Setup module directory:
+- Setup module directory: <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/920dc12d-de3f-4b79-b407-af64b847109d)
 
 - In powershell within the newly created structure run:
