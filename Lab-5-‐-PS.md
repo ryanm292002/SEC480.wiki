@@ -12,6 +12,6 @@
 - Setup module directory:
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/920dc12d-de3f-4b79-b407-af64b847109d)
 
-
+- In powershell within the newly created structure run:
 `New-ModuleManifest -Path ./480-Utils.psd1 -Author 'ryanm292002' -CompanyName 'RyanM' -RootModule '480-Utils.psm1' -Description 'vSphere automation module for DevOps'`
 
