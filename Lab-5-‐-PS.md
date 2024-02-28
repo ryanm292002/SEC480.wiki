@@ -20,6 +20,7 @@
 2. in modules directory "PS /home/sa_ryan/SEC480/modules> `code $profile`", created new vs profile
 3. in new profile run `$env:PSModulePath = $env:PSModulePath + ":/home/sa_ryan/SEC480/modules>`"
 4. check module path was created:  `$env:PSModulePath`
+5. import-module '480-utils' -force
 
 
 
