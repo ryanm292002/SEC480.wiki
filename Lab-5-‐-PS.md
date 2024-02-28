@@ -15,16 +15,11 @@
 - In powershell within the newly created structure run: <br>
 `New-ModuleManifest -Path ./480-Utils.psd1 -Author 'ryanm292002' -CompanyName 'RyanM' -RootModule '480-Utils.psm1' -Description 'vSphere automation module for DevOps'`
 
+1. Create 480-utils module file
+ `touch 480-utils.psm1`
+2. in modules directory "PS /home/sa_ryan/SEC480/modules> `code $profile`", created new vs profile
+3. in new profile run `$env:PSModulePath = $env:PSModulePath + ":/home/sa_ryan/SEC480/modules>`"
+4. check module path was created:  `$env:PSModulePath`
 
-Useful commands contained in this module
-`480Banner` <br>
-`480Connect [-server]`  <br>
-`Get-480Config [-config_path]`  <br>
-`Select-480BaseVMFolder`  <br>
-`Select-480BaseVM [-folder]`  <br>
-`Select-480Snapshot [-vm]`  <br> 
-`New-480SnapshotFrom-Name [-vmName]`  <br>
-`Set-480NetworkAdapters [-vname (VM Name) `  <br>
-`480Cloner [-config_path]`  <br>
-`480PowerToggle [-vname (VM Name)] [-powerAction ("On"/"Off")]`
+
 
