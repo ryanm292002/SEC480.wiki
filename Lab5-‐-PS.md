@@ -7,6 +7,9 @@
 
 
 # VSCODE // Powershell module setup
+
+**Please visit "[code](https://github.com/ryanm292002/SEC480)" to see the cloning powershell script**
+
 - Install Vscode from browser
 
 - Setup module directory: <br>
