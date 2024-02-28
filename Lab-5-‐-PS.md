@@ -17,14 +17,14 @@
 
 
 Useful commands contained in this module
-`480Banner`
-`480Connect [-server]`
-`Get-480Config [-config_path]`
-`Select-480BaseVMFolder`
-`Select-480BaseVM [-folder]`
-`Select-480Snapshot [-vm]`
-`New-480SnapshotFrom-Name [-vmName]```
-`Set-480NetworkAdapters [-vname (VM Name) `
-`480Cloner [-config_path]`
+`480Banner` <br>
+`480Connect [-server]`  <br>
+`Get-480Config [-config_path]`  <br>
+`Select-480BaseVMFolder`  <br>
+`Select-480BaseVM [-folder]`  <br>
+`Select-480Snapshot [-vm]`  <br> 
+`New-480SnapshotFrom-Name [-vmName]`  <br>
+`Set-480NetworkAdapters [-vname (VM Name) `  <br>
+`480Cloner [-config_path]`  <br>
 `480PowerToggle [-vname (VM Name)] [-powerAction ("On"/"Off")]`
 
