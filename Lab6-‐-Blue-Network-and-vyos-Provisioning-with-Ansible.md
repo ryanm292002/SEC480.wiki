@@ -29,6 +29,7 @@ Screenshot of the code:
 - reboot the system
 
 4. Before starting to clone this VM, we need to remove the hardware id (MAC address) so it dosnt clone it, two devices with the same MAC address can mess up the network
+
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/c11d1a7c-3bb6-41e3-b0fa-b4ab777bc2c5)
 
 - `configure`
