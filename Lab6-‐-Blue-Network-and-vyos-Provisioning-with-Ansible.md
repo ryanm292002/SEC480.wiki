@@ -46,6 +46,9 @@ Screenshot of the code:
 
 
 # Deliverable 2  Create a clone of the vyos base image called 'blue1-fw'
+- just utilized my 480clonner function, was quick and easy to create the clone of vyos.base <br>
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/c80120f9-28ac-426a-97d7-5069f9eee5e8)
+
 
 
 # Deliverable 3.  Create a utility function within 480-utils.ps1 that will start a VM or VMs with by name. 
