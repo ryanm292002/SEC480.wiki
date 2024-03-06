@@ -1,6 +1,6 @@
 # Milestone 6 - Blue Network and vyos Provisioning with Ansible
 
-# Adding two new functions to the cloning script
+# Deliverable 1 Adding two new functions to the cloning script
 
 - please note chatgpt was utilized for the get-ip function, specifically for the guest.ipaddress line, updated code here [milestone6code](https://github.com/ryanm292002/SEC480/blob/main/480-utils.psm1)
 - Overall adding these two new functions wasnt too bad as I could essentially just go off what I had in milestone 5 and just used the proper cmdlets to meet the deliverable
@@ -45,7 +45,24 @@ Screenshot of the code:
 7. with the base snapshot set, the vyos vm is now ready to be clone for the lab
 
 
-![image](https://github.com/ryanm292002/SEC480/assets/71150667/eb5522c1-569d-4fab-b5c0-3504c4868053)
+# Deliverable 2  Create a clone of the vyos base image called 'blue1-fw'
+
+
+# Deliverable 3.  Create a utility function within 480-utils.ps1 that will start a VM or VMs with by name. 
+
+- I had a poweron option within my cloning function, really all I had to do was cut the code and paste it into a function called 'powervm', and also add an option to power off. Also just lists the VMs out so the user knows what they have to choose from.
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/e56d1201-e665-4c12-9a33-5bc4c393ba70)
+
+
+# Deliverable 4. Create a utility function called Set-Network within 480-utils.ps1 that sets a virtual machine network adapter to the network of your choice. 
+
+
+
+
+
+
+
+
 
 
 
