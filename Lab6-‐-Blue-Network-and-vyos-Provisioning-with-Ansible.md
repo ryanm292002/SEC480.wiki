@@ -29,31 +29,31 @@ Screenshot of the code:
 - reboot the system
 
 configuration lines:
-vyos@vyos# delete interfaces ethernet eth0 address dhcp
+vyos@vyos# delete interfaces ethernet eth0 address dhcp   <br>
 [edit]
-vyos@vyos# set protocols static route 0.0.0.0/0 next-hop 192.168.7.250
+vyos@vyos# set protocols static route 0.0.0.0/0 next-hop 192.168.7.250 <br>
 [edit]
-vyos@vyos# set interfaces ethernet eth0 description 480-wan
+vyos@vyos# set interfaces ethernet eth0 description 480-wan <br>
 [edit]
-vyos@vyos# set system name-server 192.168.4.4
+vyos@vyos# set system name-server 192.168.4.4 <br>
 [edit]
-vyos@vyos# set system name-server 192.168.5.5
+vyos@vyos# set system name-server 192.168.5.5 <br>
 [edit]
-vyos@vyos# delete system name-server 192.168.5.5
+vyos@vyos# delete system name-server 192.168.5.5 <br>
 [edit]
-vyos@vyos# set system name-server 192.168.4.5
+vyos@vyos# set system name-server 192.168.4.5 <br>
 [edit]
-vyos@vyos# set service dns forwarding listen-address 10.0.17.2
+vyos@vyos# set service dns forwarding listen-address 10.0.17.2 <br>
 [edit]
-vyos@vyos# set service dns forwarding allow-from 10.0.17.0/24
+vyos@vyos# set service dns forwarding allow-from 10.0.17.0/24 <br>
 [edit]
-vyos@vyos# set service dns forwarding system
+vyos@vyos# set service dns forwarding system <br>
 [edit]
-vyos@vyos# set nat source rule 10 source address 10.0.17.0/24
+vyos@vyos# set nat source rule 10 source address 10.0.17.0/24 <br>
 [edit]
-vyos@vyos# set nat source rule 10 outbound-interface eth0
+vyos@vyos# set nat source rule 10 outbound-interface eth0 <br>
 [edit]
-vyos@vyos# set nat source rule 10 translation address masquerade
+vyos@vyos# set nat source rule 10 translation address masquerade <br>
 [edit]
 vyos@vyos# set system host-name blue1-fw
 
