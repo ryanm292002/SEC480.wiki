@@ -58,6 +58,12 @@ Screenshot of the code:
 
 
 # Deliverable 4. Create a utility function called Set-Network within 480-utils.ps1 that sets a virtual machine network adapter to the network of your choice. 
+- https://developer.vmware.com/docs/powercli/latest/vmware.vimautomation.core/commands/set-networkadapter/
+- Utilized reccomended cmdlets to 1. List the VMS, 2. List the adapters on the VM, 3. list the available networks to assign to, 4. Set the network adapter with chosen network.
+- Overall this function was a little challenging since I had to research what was required for the set-networkadapter cmdlet, the interface you want to change, aswell as the network you want to change it to is required.
+
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/90b21d5a-6e52-42bd-9e7e-b4aa65a1c1a6)
+
 
 
 
