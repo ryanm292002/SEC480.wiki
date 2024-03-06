@@ -65,6 +65,13 @@ Screenshot of the code:
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/90b21d5a-6e52-42bd-9e7e-b4aa65a1c1a6)
 
 
+# Deliverable 5 : setting up ansible and running an ansible ping
+
+- Create a snapshot of blue1-fw before running ansible stuff to revert back when doing the demo
+
+
+
+
 
 
 
