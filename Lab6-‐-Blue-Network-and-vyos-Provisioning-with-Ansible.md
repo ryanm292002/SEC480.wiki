@@ -2,7 +2,7 @@
 
 # Deliverable 1 Adding two new functions to the cloning script
 
-- please note chatgpt was utilized for the get-ip function, specifically for the guest.ipaddress line, updated code here [milestone6code](https://github.com/ryanm292002/SEC480/blob/main/480-utils.psm1)
+- please note chatgpt was utilized for the get-ip function, specifically for the guest.ipaddress line, updated code here [milestone6code], I get understand how it works, the regex of grabbing the IP with \d+\.\d+\ was something I was unfamiliar with and was struggling with. (https://github.com/ryanm292002/SEC480/blob/main/480-utils.psm1)
 - Overall adding these two new functions wasnt too bad as I could essentially just go off what I had in milestone 5 and just used the proper cmdlets to meet the deliverable
 
 Screenshot of the code:
