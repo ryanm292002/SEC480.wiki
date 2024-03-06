@@ -28,6 +28,36 @@ Screenshot of the code:
 - enter
 - reboot the system
 
+configuration lines:
+vyos@vyos# delete interfaces ethernet eth0 address dhcp
+[edit]
+vyos@vyos# set protocols static route 0.0.0.0/0 next-hop 192.168.7.250
+[edit]
+vyos@vyos# set interfaces ethernet eth0 description 480-wan
+[edit]
+vyos@vyos# set system name-server 192.168.4.4
+[edit]
+vyos@vyos# set system name-server 192.168.5.5
+[edit]
+vyos@vyos# delete system name-server 192.168.5.5
+[edit]
+vyos@vyos# set system name-server 192.168.4.5
+[edit]
+vyos@vyos# set service dns forwarding listen-address 10.0.17.2
+[edit]
+vyos@vyos# set service dns forwarding allow-from 10.0.17.0/24
+[edit]
+vyos@vyos# set service dns forwarding system
+[edit]
+vyos@vyos# set nat source rule 10 source address 10.0.17.0/24
+[edit]
+vyos@vyos# set nat source rule 10 outbound-interface eth0
+[edit]
+vyos@vyos# set nat source rule 10 translation address masquerade
+[edit]
+vyos@vyos# set system host-name blue1-fw
+
+
 4. Before starting to clone this VM, we need to remove the hardware id (MAC address) so it dosnt clone it, two devices with the same MAC address can mess up the network
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/c11d1a7c-3bb6-41e3-b0fa-b4ab777bc2c5)
