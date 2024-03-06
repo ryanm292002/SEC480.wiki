@@ -50,7 +50,7 @@ Screenshot of the code:
 
 # Deliverable 3.  Create a utility function within 480-utils.ps1 that will start a VM or VMs with by name. 
 
-- I had a poweron option within my cloning function, really all I had to do was cut the code and paste it into a function called 'powervm', and also add an option to power off. Also just lists the VMs out so the user knows what they have to choose from.
+- I had a poweron option within my cloning function, really all I had to do was cut the code and paste it into a function called 'powervm', and also add an option to power off. Also just lists the VMs out so the user knows what they have to choose from. <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/e56d1201-e665-4c12-9a33-5bc4c393ba70)
 
 
