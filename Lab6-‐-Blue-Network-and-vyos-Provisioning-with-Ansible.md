@@ -100,6 +100,10 @@ vyos@vyos# set system host-name blue1-fw
 
 - Create a snapshot of blue1-fw before running ansible stuff to revert back when doing the demo
 
+- Make sure to set network adapter 1 to 480-wan
+
+-
+
 
 
 
