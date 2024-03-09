@@ -98,6 +98,8 @@ vyos@vyos# set system host-name blue1-fw
 
 # Deliverable 5 : setting up ansible and running an ansible ping
 
+link to ansible code [Ansible Code](https://github.com/ryanm292002/SEC480/tree/main/ansible)
+
 - Create a snapshot of blue1-fw before running ansible stuff to revert back when doing the demo
 
 - Make sure to set network adapter 1 to 480-wan and have it to dhcp to test the ansible ping aswell as to test running the playbook changing the IP to .200
