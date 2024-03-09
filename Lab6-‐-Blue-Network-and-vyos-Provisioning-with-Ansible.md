@@ -100,9 +100,16 @@ vyos@vyos# set system host-name blue1-fw
 
 - Create a snapshot of blue1-fw before running ansible stuff to revert back when doing the demo
 
-- Make sure to set network adapter 1 to 480-wan
+- Make sure to set network adapter 1 to 480-wan and have it to dhcp to test the ansible ping aswell as to test running the playbook changing the IP to .200
 
--
+- ansible ping:
+`ansible vyos -m ping -i inventories/fw-blue1-vars.txt --user vyos --ask-pass`
+
+- ansible playbook, the documentation didnt lie this was pretty challenging, first when on the 3rd task booting the configuration from the config.boot.j2, it simply couldnt find the file, even when I specified the exact location, ended up having to make a templates folder so it was ansible/templates/files/vyos/config.boot.j2 and it finally worked, also had to change the network variable in the playbook file to 'lan' since thats what the boot file was calling.
+
+- running ansible play book
+`ansible-playbook -i inventories/fw-blue1-vars.txt --user vyos --ask-pass vyos-config.yaml`
+
 
 
 
