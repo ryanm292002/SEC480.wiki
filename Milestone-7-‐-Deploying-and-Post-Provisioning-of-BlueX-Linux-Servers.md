@@ -21,9 +21,9 @@
 
 2. Add gateway in the webconfig of pfsense: 
 Systems > routing > gateways > Add+
--Lan
--Name=bluefirewallroute
--Gateway=10.0.17.200
+- Lan
+- Name=bluefirewallroute
+- Gateway=10.0.17.200
 
 3. Add static route
 Systems > routing > static routes
