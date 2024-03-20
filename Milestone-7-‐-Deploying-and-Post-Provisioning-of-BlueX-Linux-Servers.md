@@ -15,3 +15,19 @@
 
 # 7.2 
 
+(Adding static route to the blue network on 480-fw)
+
+1. Firstly my 480-fw is on pfsense so the setup is a little different.
+
+2. Add gateway in the webconfig of pfsense: 
+Systems > routing > gateways > Add+
+-Lan
+-Name=bluefirewallroute
+-Gateway=10.0.17.200
+
+3. Add static route
+Systems > routing > static routes
+- destination network = 10.0.5.0/24
+- Gateway = bluefirewallroute
+
+
