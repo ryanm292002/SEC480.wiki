@@ -30,4 +30,10 @@ Systems > routing > static routes
 - destination network = 10.0.5.0/24
 - Gateway = bluefirewallroute
 
+4. Create the new inventory file // playbook for provisioning DHCP
+Playbook link:
+Inventory yaml file: 
+
+
+
 
