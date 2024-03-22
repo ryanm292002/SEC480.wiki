@@ -97,6 +97,7 @@ vyos@vyos# set system host-name blue1-fw
 
 
 # Deliverable 5 : setting up ansible and running an ansible ping
+- on the vyos base machine there should be 2 network adapters, put eth0 to 480wan and eth1 to the new blue network
 
 link to ansible code [Ansible Code](https://github.com/ryanm292002/SEC480/tree/main/ansible)
 
@@ -107,10 +108,14 @@ link to ansible code [Ansible Code](https://github.com/ryanm292002/SEC480/tree/m
 - ansible ping:
 `ansible vyos -m ping -i inventories/fw-blue1-vars.txt --user vyos --ask-pass`
 
-- ansible playbook, the documentation didnt lie this was pretty challenging, first when on the 3rd task booting the configuration from the config.boot.j2, it simply couldnt find the file, even when I specified the exact location, ended up having to make a templates folder so it was ansible/templates/files/vyos/config.boot.j2 and it finally worked, also had to change the network variable in the playbook file to 'lan' since thats what the boot file was calling.
+- ansible playbook, the documentation didnt lie this was pretty challenging, first when on the 3rd task booting the configuration from the config.boot.j2, it simply couldnt find the file, even when I specified the exact location, ended up having to make a templates folder so it was ansible/templates/files/vyos/config.boot.j2 (config file) and it finally worked, also had to change the network variable in the playbook file to 'lan' since thats what the boot file was calling.
 
 - running ansible play book
 `ansible-playbook -i inventories/fw-blue1-vars.txt --user vyos --ask-pass vyos-config.yaml`
+
+- blue1-fw-vars.txt = file that has variables that gets called back to in the playbook
+- .yaml/.yml = play book files
+
 
 
 
