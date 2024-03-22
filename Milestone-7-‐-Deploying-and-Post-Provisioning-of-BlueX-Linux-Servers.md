@@ -31,8 +31,18 @@ Systems > routing > static routes
 - Gateway = bluefirewallroute
 
 4. Create the new inventory file // playbook for provisioning DHCP
-Playbook link:
-Inventory yaml file: 
+Playbook link: https://github.com/ryanm292002/SEC480/blob/main/ansible/vyos-blue.yml
+Inventory yaml file: https://github.com/ryanm292002/SEC480/blob/main/ansible/fw-blue1-vars.yaml
+
+5. Run the playbook, go to blue fw and run config, show service to see the new dhcp information added for reference
+
+
+6. Creating 3 rocky clones that grab dhcp address from the new blue pool created on bluefw:
+- Use cloner function x3 and create rocky-1, rocky-2 and rocky-3
+
+7. Run network-adapt function x3 to change the network adapters of the 3 machines to the bluenetwork so they can grab from newly created dhcp pool
+
+8. run get-ip to test the 3 machines have properly grabbed a new ip
 
 
 
