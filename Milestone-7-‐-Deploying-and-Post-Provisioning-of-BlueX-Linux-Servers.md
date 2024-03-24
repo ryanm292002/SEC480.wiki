@@ -13,6 +13,8 @@
 
 6. Create base snapshot 
 
+7. Create a deployer user aswell on the 3 boxes
+
 # 7.2 
 
 (Adding static route to the blue network on 480-fw)
