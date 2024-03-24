@@ -51,7 +51,7 @@ Inventory yaml file: https://github.com/ryanm292002/SEC480/blob/main/ansible/fw-
 
 
 
-7.3 
+# 7.3 
 
 inventory file:
 playbook:
