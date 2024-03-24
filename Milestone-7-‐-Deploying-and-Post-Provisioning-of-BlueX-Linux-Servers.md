@@ -53,6 +53,9 @@ Inventory yaml file: https://github.com/ryanm292002/SEC480/blob/main/ansible/fw-
 
 7.3 
 
+inventory file:
+playbook:
+
 - add a public key for the deployer user
 -  Create a sudoers drop-in file for no password elevation to root by deployer
 -  change the hostname
@@ -65,6 +68,12 @@ Inventory yaml file: https://github.com/ryanm292002/SEC480/blob/main/ansible/fw-
 1. Create ssh key on mgmt box to put into ansible inventory file (vars section)
 
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/9f30a6fb-3803-4222-b743-8a9b9c4e72bc)
+
+2. Paste the ssh key into the public_key variable inside of the inventory file
+
+3. Run the rocky playbook with the linux inventory file which will add ubuntu in 7.4
+
+
 
 
 
