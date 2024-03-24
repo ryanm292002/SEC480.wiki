@@ -14,6 +14,9 @@
 6. Create base snapshot 
 
 7. Create a deployer user aswell on the 3 boxes
+  - adduser deployer
+  - passwd deployer
+  - usermod -aG wheel deployer
 
 # 7.2 
 
