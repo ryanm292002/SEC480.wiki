@@ -51,4 +51,21 @@ Inventory yaml file: https://github.com/ryanm292002/SEC480/blob/main/ansible/fw-
 
 
 
+7.3 
+
+- add a public key for the deployer user
+-  Create a sudoers drop-in file for no password elevation to root by deployer
+-  change the hostname
+-  change the dhcp ip address to static (10.0.5.10,11,12)
+
+
+- Turn off the machines and create a safety before ansible snapshot before continuing with the rocky boxes
+- Ensure deployer user was created and in sudo group
+
+1. Create ssh key on mgmt box to put into ansible inventory file (vars section)
+
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/9f30a6fb-3803-4222-b743-8a9b9c4e72bc)
+
+
+
 
