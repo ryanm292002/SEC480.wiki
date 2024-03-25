@@ -75,6 +75,20 @@ playbook:
 
 
 
+7.4
+
+- Create 2 new ubuntu boxes with the cloner function, make sure to put on the blue network and they should grab dhcp addresses automatically.
+- Created the default user as "rangecontrol" on the ubuntu base vm
+- Create a deployer user on both ubuntu machines
+- Cat the netplan and copy it over as a template to j2 file on mgmt box
+
+- Cloned machines will grab same dhcp address if machine-id isnt deleted:
+`sudo rm /etc/machine-id`
+`sudo systemd-machine-id-setup`
+`sudo reboot`
+
+
+
 
 
 
