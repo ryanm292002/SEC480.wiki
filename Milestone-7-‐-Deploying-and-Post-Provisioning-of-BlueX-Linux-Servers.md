@@ -88,6 +88,16 @@ playbook:
 `sudo reboot`
 
 
+1. All that was really changed from the rocky playbook was the netplan configuration which was a little different from rocky which uses nmcli:
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/167f482e-db14-49a5-ae04-ec30891a9ddf)
+
+2. Added ubuntu boxes to inventory file under 'ubuntu'
+
+3. Run the play book 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/7f821791-249e-4dd9-a0cf-787421795e7f)
+
+
+
 
 
 
