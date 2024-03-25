@@ -75,7 +75,7 @@ playbook:
 
 
 
-7.4
+# 7.4
 
 - Create 2 new ubuntu boxes with the cloner function, make sure to put on the blue network and they should grab dhcp addresses automatically.
 - Created the default user as "rangeuser" on the ubuntu base vm
@@ -89,7 +89,7 @@ playbook:
 
 1. All that was really changed from the rocky playbook was the netplan configuration which was a little different from rocky which uses nmcli:
 
-![image](https://github.com/ryanm292002/SEC480/assets/71150667/167f482e-db14-49a5-ae04-ec30891a9ddf)
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/c1f75b39-0630-4761-ae6a-b60cbaabf4a8)
 
 2. Added ubuntu boxes to inventory file under 'ubuntu'
 
