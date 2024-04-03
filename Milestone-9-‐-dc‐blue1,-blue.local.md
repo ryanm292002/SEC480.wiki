@@ -3,11 +3,51 @@ ref: https://www.altaro.com/vmware/use-invoke-vmscript-powercli-cmdlet/
 1.
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/d41d5b15-612d-4f6d-812f-d4e3a788c0d1)
 
-3.
+2.
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/f3104a04-7771-4363-9431-01fbdcf3930e)
 
 
-4. There are multiple things that need to be changed so I used parameters which essentially allowed me to use the strings from running the function
+3.
+ There are multiple things that need to be changed so I used parameters which essentially allowed me to use the strings from running the function
 ref:https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-parameters-of-Windows-PowerShell-functions
+```Edit-WVMIP -vm 'dc-blue1' -ipaddr '10.0.5.5' -subnetmask '255.255.255.0' -defaultgateway '10.0.5.2' -DNSnameserver '10.0.5.2' -ethernetdevice 'ethernet0'
+ ```
+```
+unction changewinip {
+    #define input parameters for the function, these are the string values that will be provided when running the function
+    param (
+        [Parameter(Mandatory=$true)]
+        [string]
+        $vm,
+        
+        [Parameter(Mandatory=$true)]
+        [string]
+        $ipaddr,
+
+        [Parameter(Mandatory=$true)]
+        [string]
+        $subnetmask,
+
+        [Parameter(Mandatory=$true)]
+        [string]
+        $defaultgateway,
+
+        [Parameter(Mandatory=$true)]
+        [string]
+        $DNSnameserver,
+
+        [Parameter(Mandatory=$true)]
+        [string]
+        $ethernetdevice
+
+    )```
+
+
+4. Try, catch statement (catch=error handling) with using invoke-vmscript to utilize netsh to change the IP, DNS, Gateway, Subnet mask. The DNS is seperate from the rest as it requires different command.
+
+```
+        $InvokeIP = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 set address name='$ethernetname' static $ip $mask $gateway " ```
+```       $InvokeDNS = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 add dns name='$ethernetname' $nameserver index=1"
+```
 
 
