@@ -13,7 +13,7 @@ ref:https://www.techtarget.com/searchwindowsserver/tip/Understanding-the-paramet
 ```Edit-WVMIP -vm 'dc-blue1' -ipaddr '10.0.5.5' -subnetmask '255.255.255.0' -defaultgateway '10.0.5.2' -DNSnameserver '10.0.5.2' -ethernetdevice 'ethernet0'
  ```
 ```
-unction changewinip {
+function changewinip {
     #define input parameters for the function, these are the string values that will be provided when running the function
     param (
         [Parameter(Mandatory=$true)]
@@ -40,14 +40,16 @@ unction changewinip {
         [string]
         $ethernetdevice
 
-    )```
-
+    )
+```
 
 4. Try, catch statement (catch=error handling) with using invoke-vmscript to utilize netsh to change the IP, DNS, Gateway, Subnet mask. The DNS is seperate from the rest as it requires different command.
 
 ```
-        $InvokeIP = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 set address name='$ethernetname' static $ip $mask $gateway " ```
-```       $InvokeDNS = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 add dns name='$ethernetname' $nameserver index=1"
+        $InvokeIP = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 set address name='$ethernetname' static $ip $mask $gateway " 
+```
+```      
+ $InvokeDNS = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 add dns name='$ethernetname' $nameserver index=1"
 ```
 
 
