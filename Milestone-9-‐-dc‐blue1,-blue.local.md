@@ -1,4 +1,6 @@
-# Figuring out invoke-vmscript:
+# 9.1
+
+- Figuring out invoke-vmscript:
 ref: https://www.altaro.com/vmware/use-invoke-vmscript-powercli-cmdlet/
 1.
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/d41d5b15-612d-4f6d-812f-d4e3a788c0d1)
@@ -50,6 +52,9 @@ function changewinip {
 ```
 ```      
  $InvokeDNS = Invoke-VMScript -VM $targetVm -GuestCredential $cred -ScriptText "netsh interface ipv4 add dns name='$ethernetname' $nameserver index=1"
+
 ```
+
+5. Full function can be found inside the 480utils.psm1, function is called "changewinip"
 
 
