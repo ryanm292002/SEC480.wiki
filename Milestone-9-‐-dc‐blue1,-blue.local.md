@@ -58,3 +58,14 @@ function changewinip {
 5. Full function can be found inside the 480utils.psm1, function is called "changewinip"
 
 
+# 9.2
+
+- Create an Ansible Playbook to do the following on dc-blue1 to do the following
+- Set the local admin password
+- Set the hostname (followed by reboot)
+- Create a New Forest/Domain called something like BLUE.local (reboot)
+- Create OU structure in AD
+
+
+
+
