@@ -66,6 +66,19 @@ function changewinip {
 - Create a New Forest/Domain called something like BLUE.local (reboot)
 - Create OU structure in AD
 
+- https://docs.ansible.com/ansible/latest/collections/microsoft/ad/ou_module.html
+
+- Reference: https://docs.ansible.com/ansible/latest/collections/ansible/windows/index.html, basically had to install the windows "collection" and from there made the playbook using the collections documentation, wasnt too bad and the OU stuff was just copy and pasting and changing the parent directory.
+
+1. Install the windows collection which allows ansible to function with Windows devices.
+
+ansible-galaxy collection install ansible.windows
+
+2. Ensure windows rm on target machine is enabled as that is the method of how Ansible will connect here
+```
+winrm quickconfig
+```
+
 
 
 
