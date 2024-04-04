@@ -74,9 +74,7 @@ function changewinip {
 
 ansible-galaxy collection install ansible.windows
 
-2. Ensure windows rm on target machine is enabled as that is the method of how Ansible will connect here
-```
-winrm quickconfig
+2. Running the ansible script through powershell, normally Id use winrm but powershell was what came up first during my research and seemed to work great.
 ```
 
 
