@@ -16,7 +16,7 @@
 2. `fdisk -l`
 3. Choose a hard drive, we chose second : `fdisk /dev/sdb`
 4. `n` (newpartition, just go with the default options)
-5. `w` write the partition out
+5. `w` (write)
 6. See new partition with `fdisk -l`, should see sdb1
 7. `mkfs.ext4 /dev/sdb1`
 8. `mkdir /images` (where sdb1 partition will be mounted)
