@@ -68,8 +68,12 @@ Test and deploy the image
 1. Create a new ubuntu based vm to try to deploy the xubuntu image on <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/2f805820-6913-4591-a92d-ed69ccd2cf50)
 
-2. Boot into bios and go to the boot menu, choose deploy image option <br>
+2. Boot into bios and go to the boot menu, choose deploy image option, this will deploy the image created from the fog server to the new machine <br>
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/35ee01e2-525d-4532-8988-e7a6c6009e03)
+
+3. Deploy the image to the new machine, make sure to test the deployment actually worked
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/f88e5202-9af7-4ee4-86e5-ac8826faa247)
+
 
 
 
