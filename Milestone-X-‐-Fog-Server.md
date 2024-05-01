@@ -47,6 +47,31 @@
 1. Create a new xubuntu machine on the 480 network, this will be the machine that gets its image captured
 
 2. Create a new image in the fog web gui (Image Type: Multiple Partition Image) 
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/78dd9f29-944e-4ce6-87f4-802d90e56e12)
+
+3. With newly created xubuntu machine boot into bios and boot from network, should give boot into fog, use quick registration method
+
+4. Go into gui and confirm the host was captured:
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/0de0cf06-36b5-4b9d-b006-5e8d293ea8ec)
+
+5. Configure the host with the image created in step 2:
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/8bdbc127-0c0d-4f3c-92de-9680d475e9a2)
+
+6. Boot back into the xubuntu-capture mahine bios, boot from network again, we can see the partcloner actually grabbing the partition and will upload it to the fog server
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/372734cc-416a-4a91-bad4-308ecbdf1b8d)
+<br>
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/2dee5d3f-3e06-4dd9-af7e-4c4597371597)
+
+
+Test and deploy the image
+
+1. Create a new ubuntu based vm to try to deploy the xubuntu image on <br>
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/2f805820-6913-4591-a92d-ed69ccd2cf50)
+
+2. Boot into bios and go to the boot menu, choose deploy image option <br>
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/35ee01e2-525d-4532-8988-e7a6c6009e03)
+
+
 
 
 
