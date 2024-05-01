@@ -36,4 +36,18 @@
 ![image](https://github.com/ryanm292002/SEC480/assets/71150667/11af7b8f-25dd-4cdd-b2c1-4217d2eaf062)
 7. Change the default password
 
+# DHCP prereq
+- option 66 = ip of fog server
+- option 67 = undionly.kpxe
+
+![image](https://github.com/ryanm292002/SEC480/assets/71150667/cb8edbf3-650e-4682-afce-e60e4c8bd94f)
+
+# Image capture
+
+1. Create a new xubuntu machine on the 480 network, this will be the machine that gets its image captured
+
+2. Create a new image in the fog web gui (Image Type: Multiple Partition Image) 
+
+
+
 
